@@ -6,7 +6,7 @@ Change any USB/external drive icon to a custom circular image.
 
 - Windows 10/11
 - Python 3.8+
-- Pillow (auto-installed via `install.bat`)
+- Pillow (auto-installed via `install.bat`) — ⚠️ if install fails, run manually: `pip install Pillow`
 
 ## Setup (first time only)
 
